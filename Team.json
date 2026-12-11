@@ -771,63 +771,6 @@
     "articles": []
   },
   {
-    "uid": "PUfEv6PN9mZ9tEkEfn8ZRdpb5WW2",
-    "displayName": "Marina Soto",
-    "firstName": "Marina",
-    "lastName": "Soto",
-    "roles": [
-      "Autor",
-      "Equipo Editorial"
-    ],
-    "description": {
-      "es": "Marina Soto es estudiante de College de Ciencias de la Pontificia Universidad Católica de Chile y egresada de la Academia de Talentos de la UC. Se interesa principalmente en las humanidades, con experiencia en debates —recientemente participó en uno competitivo organizado por la Universidad de Chile—, en poesía japonesa y latinoamericana, y en la elaboración de ensayos académicos y creativos. Complementa su formación con proyectos en artes visuales, como pintura al óleo y experimentación con recursos visuales. Domina, además de español, inglés, con certificación C1, y estudia japonés como tercer idioma.",
-      "en": "Marina Soto is a student at Science College at Pontificial Catholic University of Chile school and a former student of the UC Talent Academy. She is mainly interested in the humanities, with experience in debates —she recently participated in a competitive one organized by the University of Chile—, in Japanese and Latin American poetry, and in writing academic and creative essays. She complements her education with projects in visual arts, such as oil painting and experimentation with visual resources. In addition to Spanish, she is proficient in English, with C1 certification, and studies Japanese as a third language."
-    },
-    "interests": {
-      "es": [
-        "Ciencias políticas",
-        "Finanzas",
-        "Economía política",
-        "Poesía latinoamericana",
-        "Literatura universal",
-        "Debate",
-        "Química nuclear"
-      ],
-      "en": [
-        "Political Science",
-        "Finance",
-        "Political Economy",
-        "Latin American Poetry",
-        "World Literature",
-        "Debate",
-        "Nuclear Chemistry"
-      ]
-    },
-    "institution": "Pontificia Universidad Católica de Chile ",
-    "orcid": "",
-    "publicEmail": "marina.soto@estudiante.uc.cl",
-    "social": {},
-    "imageUrl": "https://i.postimg.cc/wvyRyZPS/f1c87432-6951-497a-8c5b-cb55984d7088.jpg",
-    "slug": "marina-soto",
-    "isAnonymous": false,
-    "claimHash": null,
-    "articles": [
-      {
-        "title": "“Leviatán” de Thomas Hobbes: Sobre los Gentiles y el Estado",
-        "titleEn": "Leviathan by Thomas Hobbes: About the Gentile and the Commonwealth",
-        "submissionId": "SUB-1782524181781-VFJFN0Y5V",
-        "fecha": "2026-09-03",
-        "volumen": "2",
-        "numero": "2",
-        "area": "Ciencias Políticas y Relaciones Internacionales",
-        "numeroArticulo": 18,
-        "pdfUrl": "https://www.revistacienciasestudiantes.com/articless/pdfs/Article-leviatan-de-thomas-hobbes-sobre-los-gentiles-y-el-estado-18.pdf",
-        "slug": "leviatan-de-thomas-hobbes-sobre-los-gentiles-y-el-estado-18",
-        "permalink": "leviatan-de-thomas-hobbes-sobre-los-gentiles-y-el-estado-18"
-      }
-    ]
-  },
-  {
     "uid": "SXT77f1iIXhPewA8Endank8YjuW2",
     "displayName": "Renato Vergara",
     "firstName": "Renato",
@@ -2251,6 +2194,63 @@
         "pdfUrl": "https://www.revistacienciasestudiantes.com/Articles/Article-sendero-luminoso-cuando-el-pueblo-tambien-es-un-enemigo-3.pdf",
         "slug": "sendero-luminoso-cuando-el-pueblo-tambien-es-un-enemigo-3",
         "permalink": "sendero-luminoso-cuando-el-pueblo-tambien-es-un-enemigo-3"
+      }
+    ]
+  },
+  {
+    "uid": "PUfEv6PN9mZ9tEkEfn8ZRdpb5WW2",
+    "displayName": "Marina Soto",
+    "firstName": "Marina",
+    "lastName": "Soto",
+    "roles": [
+      "Autor",
+      "Editora de Sección"
+    ],
+    "description": {
+      "es": "Marina Soto es estudiante de College de Ciencias de la Pontificia Universidad Católica de Chile y egresada de la Academia de Talentos de la UC. Se interesa principalmente en las humanidades, con experiencia en debates —recientemente participó en uno competitivo organizado por la Universidad de Chile—, en poesía japonesa y latinoamericana, y en la elaboración de ensayos académicos y creativos. Complementa su formación con proyectos en artes visuales, como pintura al óleo y experimentación con recursos visuales. Domina, además de español, inglés, con certificación C1, y estudia japonés como tercer idioma.",
+      "en": "Marina Soto is a student at Science College at Pontificial Catholic University of Chile school and a former student of the UC Talent Academy. She is mainly interested in the humanities, with experience in debates —she recently participated in a competitive one organized by the University of Chile—, in Japanese and Latin American poetry, and in writing academic and creative essays. She complements her education with projects in visual arts, such as oil painting and experimentation with visual resources. In addition to Spanish, she is proficient in English, with C1 certification, and studies Japanese as a third language."
+    },
+    "interests": {
+      "es": [
+        "Ciencias políticas",
+        "Finanzas",
+        "Economía política",
+        "Poesía latinoamericana",
+        "Literatura universal",
+        "Debate",
+        "Química nuclear"
+      ],
+      "en": [
+        "Political Science",
+        "Finance",
+        "Political Economy",
+        "Latin American Poetry",
+        "World Literature",
+        "Debate",
+        "Nuclear Chemistry"
+      ]
+    },
+    "institution": "Pontificia Universidad Católica de Chile ",
+    "orcid": "",
+    "publicEmail": "marina.soto@estudiante.uc.cl",
+    "social": {},
+    "imageUrl": "https://i.postimg.cc/wvyRyZPS/f1c87432-6951-497a-8c5b-cb55984d7088.jpg",
+    "slug": "marina-soto",
+    "isAnonymous": false,
+    "claimHash": null,
+    "articles": [
+      {
+        "title": "“Leviatán” de Thomas Hobbes: Sobre los Gentiles y el Estado",
+        "titleEn": "Leviathan by Thomas Hobbes: About the Gentile and the Commonwealth",
+        "submissionId": "SUB-1782524181781-VFJFN0Y5V",
+        "fecha": "2026-09-03",
+        "volumen": "2",
+        "numero": "2",
+        "area": "Ciencias Políticas y Relaciones Internacionales",
+        "numeroArticulo": 18,
+        "pdfUrl": "https://www.revistacienciasestudiantes.com/articless/pdfs/Article-leviatan-de-thomas-hobbes-sobre-los-gentiles-y-el-estado-18.pdf",
+        "slug": "leviatan-de-thomas-hobbes-sobre-los-gentiles-y-el-estado-18",
+        "permalink": "leviatan-de-thomas-hobbes-sobre-los-gentiles-y-el-estado-18"
       }
     ]
   }
